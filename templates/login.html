@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='login.css') }}">
+    <title>login</title>
+</head>
+<body>
+<div>
+<h2 class = "heading">Login</h2>
+
+<form method="POST">
+    <input type="text" name="username" class="input-button" placeholder="Username"><br>
+    <input type="password" name="password" class="input-button" placeholder="Password"><br>
+    <button type="submit" id="button">Login</button>
+</form>
+</div>
+<div id="Account-button">
+<a href="/signup" >Create Account</a> 
+</div>
+</body>
+</html>

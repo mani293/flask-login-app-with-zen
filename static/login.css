@@ -1,0 +1,39 @@
+body {
+    background-color: lightblue;
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+
+
+.input-button{
+    margin-top: 0.5%;
+}
+
+#button{
+  
+    background-color: lightblue;
+    margin-top: 2%;
+    margin-bottom: 1%;
+    border-radius: 10%; 
+
+}
+
+  
+
+.heading{
+
+    padding-top: 5%;
+    padding-bottom: 1%;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+#Account-button{
+margin-top: 2%;
+
+}
+
+a:link {
+  
+  text-decoration: none;
+}

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sign up</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='signup.css') }}">
+
+</head>
+<body>
+<div>
+<h2 class = "heading">Sign up</h2>
+<form method="POST">
+    <input type="text" name="username" class="input-button" placeholder="Username"><br>
+    <input type="text" name="email" class="input-button" placeholder="Email Address"><br>
+    <input type="text" name="phonenumber" class="input-button" placeholder="Phone Number"><br>
+    <input type="password" name="password" class="input-button" placeholder="Set Password"><br>
+    <input type="text" name="origin" class="input-button" placeholder="Country"><br>
+
+    <button type="submit" id="button">Sign up</button>
+</form>
+</div>
+<div id="Account-button">
+<a href="/login">Go to Login</a>
+</div> 
+</body>
+</html>
