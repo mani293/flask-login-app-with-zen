@@ -1,6 +1,6 @@
 from flask import Flask, render_template, request, redirect
 import pyodbc
-from werkzeug.security import generate_password_hash, check_password_hash
+
 
 app = Flask(__name__)
 
@@ -13,20 +13,18 @@ def signup():
     if request.method == "POST":
         username = request.form["username"]
         password = request.form["password"]
-        hashed_password = generate_password_hash(password)
         email = request.form["email"]
         phonenumber = request.form["phonenumber"]
         origin = request.form["origin"]
-    
+        
         cur = conn.cursor()
         cur.execute(
-    "INSERT INTO users (username, user_password, email, phonenumber, origin) VALUES (?, ?,?,?,?)",
-    (username, hashed_password, email, phonenumber, origin)
+    "INSERT INTO users (username, user_password, email, phonenumber, origin) VALUES (?, ?, ?, ?, ?)",
+    (username, password, email, phonenumber, origin)
 )
         conn.commit()
-
+            
         return redirect("/login")
-
     return render_template("signup.html")
 
 
@@ -45,13 +43,13 @@ def login():
         user = cur.fetchone()
         if user:
              
-            stored_password = user[1].strip().replace(" ","")
+            stored_password = user[1].strip()
             print("Stored:", repr(stored_password))
             print("Entered:", repr(password))
-            if check_password_hash(stored_password, password):
+            if stored_password == password:
                 return redirect("/dashboard")
-        else:
-            return "Invalid Credentials ❌"
+            else:
+                return render_template("invalid.html")
 
     return render_template("login.html")
 

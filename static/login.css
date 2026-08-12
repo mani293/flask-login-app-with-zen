@@ -1,39 +1,62 @@
-body {
-    background-color: lightblue;
-    text-align: center;
-    font-family: Georgia, 'Times New Roman', Times, serif;
+a:link {
+  
+  text-decoration: none;
 }
 
 
+body {
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    
+}
+
+#image{
+   padding:4% ;
+   height: 90px;
+   width: 90px;
+}
+
+.heading{
+    color: rgb(19, 19, 19);
+    font-family: "Playfair Dsplay", serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: italic;
+    
+}
 
 .input-button{
-    margin-top: 0.5%;
+    background-color: transparent;
+    margin-top: 4%;
+    margin-bottom: 4%;
+    margin-left: 0%;
+    margin-right: 0%;
+    border: 1;
 }
 
 #button{
   
-    background-color: lightblue;
-    margin-top: 2%;
-    margin-bottom: 1%;
-    border-radius: 10%; 
+    margin-top: 4%;
+    margin-bottom: 3%;
+    margin-left: 5%;
+    margin-right: 5%;
+    color: white;   
+    background-color: blue;
 
 }
 
-  
-
-.heading{
-
-    padding-top: 5%;
-    padding-bottom: 1%;
-    font-family: Georgia, 'Times New Roman', Times, serif;
+#box{
+    margin: 0% 25% 0% 25%;
 }
 
 #Account-button{
-margin-top: 2%;
+margin: 0% 35% 0% 35%;
+color: white;
+background-color: rgba(206, 205, 205, 0.632);
 
 }
 
-a:link {
-  
-  text-decoration: none;
+#page-content{
+   margin: 5% 35% 0% 35%;
+   background-color: rgba(206, 205, 205, 0.304);
 }
